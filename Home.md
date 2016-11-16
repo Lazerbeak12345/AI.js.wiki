@@ -71,6 +71,6 @@ At any point in time, if a response from your bot deserves a reward, you can use
 ```
 myAI.reward();
 ```
-> When used appropriately, the AI will associate input with punishments.
+> When used appropriately, the AI will associate input with punishments and rewards.
 
 You can also use `myAI.punish();` to punish the robot.
