@@ -23,7 +23,7 @@ var myAI= new Ai("Your robots name here");
 By default your bot can take strings for a chat-bot setting, but let's say that you want it to take an object describing something.
 Code like this will work:
 ```
-var myAI= new Ai"Your robots name here",{
+var myAI= new Ai("Your robots name here",{
     inputTypes:{
         "object":function(input) {
             return JSON.stringify(input);//It must return a string
