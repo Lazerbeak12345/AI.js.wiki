@@ -16,14 +16,14 @@ This will require another repo.
 ##Making a new bot
 You can make a new bot(with no knowledge or training) with code like this:
 ```
-var myAI= new AI("Your robots name here");
+var myAI= new Ai("Your robots name here");
 ```
 ###Configuring your bot
 ####Allowed input types
 By default your bot can take strings for a chat-bot setting, but let's say that you want it to take an object describing something.
 Code like this will work:
 ```
-var myAI= new AI("Your robots name here",{
+var myAI= new Ai"Your robots name here",{
     inputTypes:{
         "object":function(input) {
             return JSON.stringify(input);//It must return a string
@@ -35,7 +35,7 @@ var response myAI.respondTo({foo:"bar"});
 As you may have noticed, it automatically detects what type it is.
 But, this uses the `typeof` operator, and can be risky, so you can do this instead:
 ```
-var myAI= new AI("Your robots name here",{
+var myAI= new Ai("Your robots name here",{
     inputTypes:{
         "my custom type":function(input) {
             return JSON.stringify(input);//It must return a string
@@ -48,7 +48,7 @@ var response myAI.respondTo({foo:"bar"},"my custom type");
 Let's say you want to set default responses for your bot.
 Here is an example of how that may work:
 ```
-var myAI= new AI("Your robots name here",{
+var myAI= new Ai("Your robots name here",{
     defaultResponces:{
         "Who programmed you?":"That awesome dude who goes by Lazerbeak12345 on GitHub"
     }
@@ -57,7 +57,7 @@ var myAI= new AI("Your robots name here",{
 ###Interacting with your bot
 To chat with your bot you can simply run something like this:
 ```
-var myAI= new AI("Your robots name here"",{
+var myAI= new Ai("Your robots name here",{
     defaultResponces:{
         "Who programmed you?":"That awesome dude who goes by Lazerbeak12345 on GitHub."
     }
