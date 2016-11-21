@@ -1,4 +1,4 @@
-#Welcome to the AIR-bot wiki!
+#Welcome to the AI.js wiki!
 ##Setup (help wanted for documentation)
 For websites you can use this:
 ```
@@ -9,9 +9,6 @@ For node you can use this(review needed):
 ```
 const Ai = require("path/to/AI.js");
 ```
-
-> Sometime in the future there may be a way to hybrid AIR bot and Hubot.
-This will require another repo.
 
 ##Making a new bot
 You can make a new bot(with no knowledge or training) with code like this:
